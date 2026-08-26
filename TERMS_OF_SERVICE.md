@@ -4,112 +4,151 @@
 
 ## 1. Acceptance of Terms
 
-By using Shop Bot ("the Bot"), you agree to these Terms of Service. If you do not agree, do not use the Bot.
+By inviting the ColorCrafting Bot ("Bot", "Service", "we", "our", or "us") to your Discord server or using any of its features, you agree to comply with and be bound by these Terms of Service. If you do not agree to these terms, do not use the Bot.
 
 ## 2. Description of Service
 
-Shop Bot is a free Discord bot that enables users to:
-- Create and manage shops and inventories
-- Set prices and reserve items
-- Display shop summaries and order information
-- Configure wagons and other game-related features
+The ColorCrafting Bot is a Discord bot designed to facilitate recipe creation, management, and crafting gameplay within Discord servers. The Bot provides commands for creating recipes, tracking ingredients, managing crafting sessions, and related functionality.
 
-The Bot is provided "as-is" without warranty.
+## 3. User Responsibilities
 
-## 3. Free Service
+### 3.1 Compliance with Discord Terms
 
-The Bot is provided free of charge. There are no subscription fees or hidden costs.
+By using the ColorCrafting Bot, you agree to comply with:
+- Discord's Terms of Service
+- Discord's Community Guidelines
+- All applicable laws and regulations in your jurisdiction
 
-## 4. License and Restrictions
+### 3.2 Prohibited Uses
 
-You are granted a limited, non-exclusive, non-transferable license to use the Bot in accordance with these Terms.
+You agree NOT to use the Bot to:
 
-You agree **not** to:
-- Use the Bot for illegal activities
-- Spam commands or abuse the Bot's features
-- Attempt to hack, reverse engineer, or exploit the Bot
-- Use the Bot to store illegal or harmful content
-- Impersonate others or misrepresent your identity
-- Circumvent any access restrictions
+- Automate commands in violation of Discord's automation policies
+- Spam, flood, or disrupt server or bot functionality
+- Attempt to gain unauthorized access to the Bot or its systems
+- Reverse engineer, decompile, or attempt to extract the source code (except where permitted by license)
+- Harass, threaten, defame, or abuse other users through the Bot
+- Create content that violates Discord's policies (hateful content, explicit material, etc.)
+- Misuse the admin panel or configuration features to harm the server
+- Bypass security measures or restrictions
 
-## 5. User Responsibilities
+### 3.3 User-Generated Content
 
-You are responsible for:
-- Maintaining backup copies of important shop data
-- Complying with Discord's Terms of Service
-- Ensuring your use complies with all applicable laws
-- Not misusing the Bot to harm others
+You are responsible for all content you create through the Bot, including:
+- Recipe names, descriptions, and ingredients
+- Any text or data you input through commands
+- The consequences of sharing this content with other server members
 
-## 6. Limitations of Liability
+## 4. Intellectual Property Rights
 
-**DISCLAIMER:** THE BOT IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
+### 4.1 Bot Ownership
 
-To the maximum extent permitted by law:
-- The Bot administrators are not liable for data loss, corruption, or unavailability
-- We are not liable for indirect, incidental, or consequential damages
-- We are not liable for third-party actions or Discord service disruptions
-- Our total liability does not exceed the value of services provided ($0 for free users)
+The ColorCrafting Bot, including its code, design, and functionality, is owned by the development team. The Bot is provided under an open-source license (see LICENSE file in the repository).
 
-## 7. Data Loss
+### 4.2 Your Content
 
-The Bot administrators are **not responsible** for:
-- Lost, corrupted, or deleted data
-- Service interruptions or downtime
-- Compatibility issues with Discord updates
-- Accidental misuse of commands
+You retain ownership of content you create through the Bot (recipes, configurations, etc.). By using the Bot, you grant us a non-exclusive, royalty-free license to store and process this content to provide the Service.
 
-**Backup your data regularly.**
+## 5. Limitations of Liability
 
-## 8. Service Availability
+### 5.1 "AS-IS" Provision
 
-- The Bot is provided on a best-effort basis
-- Uptime is not guaranteed
-- The Bot may be unavailable for maintenance, updates, or debugging
-- We may modify or discontinue features without notice
+The ColorCrafting Bot is provided on an "AS-IS" and "AS-AVAILABLE" basis. We make no warranties, express or implied, regarding:
 
-## 9. Termination
+- The Bot's availability, reliability, or performance
+- That the Bot will meet your specific requirements
+- That the Bot will be error-free or uninterrupted
+- Data preservation or recovery
+
+### 5.2 Disclaimer of Damages
+
+To the maximum extent permitted by law, we shall not be liable for:
+
+- Loss of data, recipes, or configurations
+- Loss of access to the Bot or its features
+- Indirect, incidental, consequential, or punitive damages
+- Damages resulting from server issues, Discord outages, or third-party interference
+
+## 6. Availability and Modifications
+
+### 6.1 Service Availability
+
+We strive to maintain continuous availability but do not guarantee uninterrupted service. The Bot may be temporarily unavailable for maintenance, updates, or due to technical issues beyond our control.
+
+### 6.2 Modifications to the Service
 
 We reserve the right to:
-- Remove the Bot from your server for violation of these Terms
-- Terminate your access to the Bot
-- Delete data associated with violating servers
+- Modify, update, or enhance Bot features at any time
+- Change command syntax or functionality
+- Add or remove features
+- Update pricing or access terms (if applicable)
 
-## 10. Intellectual Property
+We will make reasonable efforts to provide notice of significant changes.
 
-- The Bot's code and functionality are the property of the developers
-- You retain ownership of data you input into the Bot
-- You grant us a license to store and process your data to provide the Bot's services
+### 6.3 Discontinuation
 
-## 11. Modifications to Terms
+We reserve the right to discontinue the Bot or specific features with reasonable notice. Upon discontinuation, we will provide a reasonable grace period for data export or deletion.
 
-We may update these Terms at any time. Continued use of the Bot constitutes acceptance of modified Terms.
+## 7. Termination
 
-## 12. Governing Law
+### 7.1 By You
 
-These Terms are governed by applicable law where the Bot is operated. Any disputes are subject to binding arbitration or applicable court jurisdiction.
+You may discontinue using the Bot at any time by removing it from your Discord server or ceasing to use its commands.
 
-## 13. Third-Party Services
+### 7.2 By Us
 
-This Bot operates on Discord and is subject to:
-- [Discord's Terms of Service](https://discord.com/terms)
-- [Discord's Community Guidelines](https://discord.com/guidelines)
+We may suspend or terminate your access to the Bot if you:
 
-Your use of Discord is governed by their policies.
+- Violate these Terms of Service or Discord's Terms of Service
+- Engage in abusive, harmful, or disruptive behavior
+- Attempt to compromise the Bot's security
+- Violate applicable laws
 
-## 14. Support and Reporting
+Termination will result in removal of the Bot from your server and may result in data deletion according to our data retention policy.
 
-- No guaranteed support is provided
-- Report bugs or issues to the Bot's administrator
-- Provide as much detail as possible to help us improve the Bot
+## 8. Governing Law and Jurisdiction
 
-## 15. Severability
+These Terms of Service are governed by and construed in accordance with applicable laws. Any legal disputes shall be resolved through good-faith negotiation or mediation.
 
-If any provision of these Terms is found unenforceable, the remaining provisions continue in full effect.
+## 9. Indemnification
 
-## 16. Entire Agreement
+You agree to indemnify and hold harmless the Bot's developers from any claims, damages, or expenses arising from:
 
-These Terms, along with our Privacy Policy, constitute the entire agreement between you and the Bot administrators.
+- Your violation of these Terms of Service
+- Your misuse of the Bot
+- Your user-generated content
+- Your violation of applicable laws
+
+## 10. Third-Party Services
+
+The Bot operates within Discord's platform and relies on Discord's infrastructure. We are not responsible for:
+
+- Discord service outages or interruptions
+- Discord's policy changes
+- Loss of access to Discord
+- Third-party integrations or dependencies
+
+## 11. Changes to Terms
+
+We may modify these Terms of Service at any time. Material changes will be noted by updating the "Last Updated" date and, where appropriate, by providing notice to users.
+
+Your continued use of the Bot following changes constitutes acceptance of the updated Terms.
+
+## 12. Entire Agreement
+
+These Terms of Service, together with our Privacy Policy, constitute the entire agreement between you and the developers regarding the Bot and supersede all prior agreements and understandings.
+
+## 13. Severability
+
+If any provision of these Terms is found to be invalid or unenforceable, that provision shall be modified to the minimum extent necessary to make it valid, and the remaining provisions shall remain in full force and effect.
+
+## 14. Contact and Support
+
+For questions about these Terms of Service, bug reports, or support requests, please:
+
+- **GitHub Issues:** [ColorCrafting Repository Issues](https://github.com/SynCountyBots/ColorCrafting/issues)
+- **Discord Server:** Contact server administrators in the Syn County RP community
 
 ---
 
-**By using Shop Bot, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
+*These Terms of Service are provided "as-is" and are subject to change at any time without notice.*
